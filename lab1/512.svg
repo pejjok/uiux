@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="512"
+   height="512"
+   viewBox="0 0 512 512"
+   version="1.1"
+   id="svg13"
+   sodipodi:docname="logo2.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs13" />
+  <sodipodi:namedview
+     id="namedview13"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.95898438"
+     inkscape:cx="240.35845"
+     inkscape:cy="248.70061"
+     inkscape:window-width="1309"
+     inkscape:window-height="699"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg13" />
+
+  <rect
+     width="512"
+     height="512"
+     rx="112"
+     fill="#14181c"
+     id="rect1"
+     x="0"
+     y="0" />
+  <g
+     transform="matrix(2.7275821,0,0,2.7202648,148.41155,38.065173)"
+     fill="#3cc4b5"
+     id="g5">
+    <circle
+       cx="24"
+       cy="18"
+       r="12"
+       id="circle1" />
+    <circle
+       cx="50"
+       cy="18"
+       r="12"
+       id="circle2" />
+    <rect
+       x="10"
+       y="32"
+       width="46"
+       height="38"
+       rx="8"
+       id="rect2" />
+    <path
+       d="m 56,42 16,-8 c 2.2091,-1.1046 4.8,0.5018 4.8,2.9718 v 28.0564 c 0,2.47 -2.5909,4.0764 -4.8,2.9718 L 56,60 Z"
+       id="path2" />
+    <g
+       fill="#14181c"
+       id="g4">
+      <circle
+         cx="24"
+         cy="18"
+         r="4.5"
+         id="circle3" />
+      <circle
+         cx="50"
+         cy="18"
+         r="4.5"
+         id="circle4" />
+    </g>
+  </g>
+  <g
+     transform="matrix(2.3,0,0,2.3,76.6,250.18493)"
+     id="g9">
+    <path
+       fill="#ffc857"
+       d="m 16,4 h 32 l 18,18 v 46 c 0,4.4183 -3.5817,8 -8,8 H 16 C 11.5817,76 8,72.4183 8,68 V 12 C 8,7.58172 11.5817,4 16,4 Z"
+       id="path5" />
+    <path
+       fill="#14181c"
+       fill-opacity="0.3"
+       d="m 48,4 v 14 c 0,2.2091 1.7909,4 4,4 h 14 z"
+       id="path6" />
+    <g
+       fill="#14181c"
+       id="g8">
+      <rect
+         x="20"
+         y="34"
+         width="24"
+         height="5"
+         rx="2.5"
+         id="rect6" />
+      <rect
+         x="20"
+         y="46"
+         width="34"
+         height="5"
+         rx="2.5"
+         id="rect7" />
+      <rect
+         x="20"
+         y="58"
+         width="28"
+         height="5"
+         rx="2.5"
+         id="rect8" />
+    </g>
+  </g>
+  <g
+     transform="matrix(2.3,0,0,2.3,262,250.18493)"
+     id="g13">
+    <path
+       fill="#ff6b57"
+       d="M 10,14 C 10,8.47715 14.4772,4 20,4 h 40 c 5.5228,0 10,4.47715 10,10 V 40 C 70,59.8823 56.5685,76 40,76 23.4315,76 10,59.8823 10,40 Z"
+       id="path9" />
+    <g
+       fill="none"
+       stroke="#14181c"
+       stroke-width="4.5"
+       stroke-linecap="round"
+       id="g12">
+      <path
+         d="m 23,30 c 2.5,-4.5 8.5,-4.5 11,0"
+         id="path10" />
+      <path
+         d="m 46,30 c 2.5,-4.5 8.5,-4.5 11,0"
+         id="path11" />
+      <path
+         d="m 26,48 c 4,8 24,8 28,0"
+         id="path12" />
+    </g>
+  </g>
+</svg>
